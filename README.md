@@ -1,9 +1,9 @@
 # R&S - Research Studies Anatolia Journal
 
-**e-ISSN:** 2630-6441
-**Yayıncı / Editör:** Dr. Arif YILDIZ
-**Web:** https://dergipark.org.tr/tr/pub/rs
-**E-posta:** rsanatolia@gmail.com
+- **e-ISSN:** 2630-6441
+- **Yayıncı / Editör:** Dr. Arif YILDIZ
+- **Web:** https://dergipark.org.tr/tr/pub/rs
+- **E-posta:** rsanatolia@gmail.com
 
 R&S - Research Studies Anatolia Journal, 2018'den beri yayımlanan, hakemli, açık erişimli ve uluslararası bir sosyal ve beşeri bilimler dergisidir. Ocak 2022 (Cilt 5, Sayı 1) sayısından itibaren uluslararası olarak yayımlanmaktadır. Sayılar Ocak, Nisan, Temmuz ve Ekim aylarında çıkar. Yayın dilleri Türkçe ve İngilizcedir.
 
